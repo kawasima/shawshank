@@ -8,6 +8,8 @@ Shawshank is a file transportation tool via QR Code.
 Setup
 -----
 
+Requires Node.js 22.22 or later.
+
 ```sh
 npm install
 ```
