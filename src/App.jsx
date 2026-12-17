@@ -1,5 +1,5 @@
 import React, { lazy, Suspense, useState } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router'
 import './app.css'
 import Home from './Home'
 import Download from './Download'

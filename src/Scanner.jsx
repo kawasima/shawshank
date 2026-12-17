@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useParams } from 'react-router'
 import { Html5Qrcode } from 'html5-qrcode'
 
 export default function Scanner() {

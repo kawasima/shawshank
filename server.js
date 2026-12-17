@@ -108,7 +108,7 @@ app.get('/complete/:fileId', (req, res) => {
 if (isProd) {
   // Production: serve pre-built static files
   app.use(express.static(path.join(import.meta.dirname, 'dist')))
-  app.get('*', (req, res) => {
+  app.get('/{*splat}', (req, res) => {
     res.sendFile(path.join(import.meta.dirname, 'dist', 'index.html'))
   })
 
